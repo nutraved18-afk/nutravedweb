@@ -1,0 +1,28 @@
+<article class="product-card">
+  <div class="product-card__image">
+    <img *ngIf="!imageFailed" [src]="product.image" [alt]="product.englishName + ' - ' + product.name" loading="lazy"
+      (error)="onImageError()" />
+    <div class="product-card__fallback" *ngIf="imageFailed">
+      <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <span class="product-card__category">{{ product.category }}</span>
+  <h3 class="product-card__name">{{ product.name }}</h3>
+  <p class="product-card__english">{{ product.englishName }}</p>
+  <p class="product-card__desc">{{ product.description }}</p>
+
+  <div class="product-card__prices" *ngIf="product.priceList?.length">
+    <div class="flex flex-wrap gap-2 my-2">
+      <span *ngFor="let p of product.priceList"
+        class="px-2.5 py-1 text-xs font-semibold rounded-full bg-[#0F5132]/10 text-[#0F5132]">
+        {{ p.size }} - ₹{{ p.price }}
+      </span>
+    </div>
+  </div>
+
+  <button class="product-card__cta" (click)="order()">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    Order on WhatsApp
+  </button>
+</article>

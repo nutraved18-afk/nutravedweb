@@ -1,0 +1,59 @@
+<section class="contact">
+  <div class="contact__inner">
+    <h2>Get in Touch</h2>
+    <p>Reach us on WhatsApp, Instagram, or send an enquiry below.</p>
+
+    <form class="contact__form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+      <div class="contact__field">
+        <label for="name">Name</label>
+        <input id="name" type="text" formControlName="name" />
+        <small *ngIf="form.get('name')?.touched && form.get('name')?.invalid">
+          Name is required.
+        </small>
+      </div>
+
+      <div class="contact__field">
+        <label for="mobile">Mobile Number</label>
+        <input id="mobile" type="tel" formControlName="mobile" />
+        <small *ngIf="form.get('mobile')?.touched && form.get('mobile')?.invalid">
+          Enter a valid 10-digit mobile number.
+        </small>
+      </div>
+
+      <div class="contact__field">
+        <label for="email">Email</label>
+        <input id="email" type="email" formControlName="email" />
+        <small *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
+          Enter a valid email address.
+        </small>
+      </div>
+
+      <div class="contact__field">
+        <label for="product">Product</label>
+        <select id="product" formControlName="product">
+          <option value="">Select a product (optional)</option>
+          <option *ngFor="let p of products" [value]="p.englishName">{{ p.englishName }}</option>
+        </select>
+      </div>
+
+      <div class="contact__field">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" formControlName="message"></textarea>
+        <small *ngIf="form.get('message')?.touched && form.get('message')?.invalid">
+          Message is required.
+        </small>
+      </div>
+
+      <button class="contact__submit" type="submit" [disabled]="state === 'loading'">
+        {{ state === 'loading' ? 'Sending...' : 'Submit Enquiry' }}
+      </button>
+
+      <p class="contact__success" *ngIf="state === 'success'">
+        Thank you! Your enquiry has been submitted successfully.
+      </p>
+      <p class="contact__error" *ngIf="state === 'error'">
+        We couldn't submit your enquiry right now. Please contact us on WhatsApp.
+      </p>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,38 @@
+<header class="navbar">
+  <div class="navbar__inner">
+
+    <!-- Brand -->
+    <a href="#home" class="navbar__brand" (click)="closeMenu()" aria-label="NutraVed Home">
+      <span class="navbar__logo">
+        <img src="assets/brand/brand-logo.png" alt="NutraVed Logo" />
+      </span>
+      <span class="navbar__brand-name">
+        {{ brandName }}
+      </span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar__links" [class.navbar__links--open]="isMenuOpen">
+      <a href="#home" (click)="closeMenu()">Home</a>
+
+      <a href="#about" (click)="closeMenu()">About Us</a>
+
+      <a href="#products" (click)="closeMenu()">Our Products</a>
+
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+
+      <button class="navbar__whatsapp-link" (click)="orderOnWhatsapp()">
+        Order on WhatsApp
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <button class="navbar__toggle" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen"
+      aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>

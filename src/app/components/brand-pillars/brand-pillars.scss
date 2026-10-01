@@ -1,0 +1,46 @@
+.pillars {
+  padding: 3rem 1.5rem;
+
+  &__grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.25rem;
+  }
+
+  &__item {
+    text-align: center;
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.75rem 1rem;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    i {
+      font-size: 1.6rem;
+      color: var(--color-primary);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    p {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: 0.95rem;
+      color: #333;
+      margin: 0;
+    }
+  }
+}
+
+@media (max-width: 960px) {
+  .pillars__grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+  .pillars__grid { grid-template-columns: repeat(2, 1fr); }
+}

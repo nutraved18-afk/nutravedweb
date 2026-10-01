@@ -1,0 +1,8 @@
+<section class="pillars">
+  <div class="pillars__grid">
+    <div class="pillars__item" *ngFor="let pillar of pillars">
+      <i [class]="pillar.icon" aria-hidden="true"></i>
+      <p>{{ pillar.text }}</p>
+    </div>
+  </div>
+</section>

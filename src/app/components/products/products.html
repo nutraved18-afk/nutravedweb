@@ -1,0 +1,13 @@
+<section class="products">
+  <div class="products__inner">
+    <h2 class="products__title">Our Products</h2>
+    <p class="products__subtitle">
+      Traditional recipes, natural ingredients, made the way nature intended.
+    </p>
+
+    <div class="products__grid">
+      <app-product-card *ngFor="let product of products" [product]="product">
+      </app-product-card>
+    </div>
+  </div>
+</section>

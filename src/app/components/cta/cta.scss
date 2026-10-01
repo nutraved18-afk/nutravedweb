@@ -1,0 +1,30 @@
+.cta {
+  background: var(--color-primary);
+  padding: 3.5rem 1.5rem;
+  text-align: center;
+  color: #fff;
+
+  &__inner {
+    max-width: 700px;
+    margin: 0 auto;
+
+    h2 { font-size: 1.9rem; margin-bottom: 0.6rem; }
+    p { opacity: 0.9; margin-bottom: 1.75rem; }
+  }
+
+  &__btn {
+    background: var(--color-secondary);
+    color: #4a2f10;
+    border: none;
+    padding: 0.85rem 1.75rem;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: transform 0.2s ease;
+
+    &:hover { transform: translateY(-2px); }
+  }
+}
