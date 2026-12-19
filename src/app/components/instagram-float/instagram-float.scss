@@ -20,3 +20,9 @@
   text-decoration: none;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
+
+/* phones: smaller buttons tucked into the corner (and clear of the iOS home bar) so they cover less content */
+@media (max-width: 640px) {
+  .social-float { right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); gap: 8px; }
+  .instagram-float { width: 44px; height: 44px; font-size: 1.3rem; }
+}

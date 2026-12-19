@@ -1,12 +1,14 @@
-
-
 export const SITE_CONFIG = {
   brandName: 'Nutra वेद',
-  tagline: "Nature's Wisdom",
+  tagline: "Nature's Wisdom, Pure Nutrition",
 
-  whatsappNumber: '919527510831', // TODO: confirm real number
-  instagramUrl: 'https://www.instagram.com/nutra_ved?igsi=OGxobTJzYWtybGRs', 
-  formspreeEndpoint: '', // TODO: add real Formspree endpoint
+  whatsappNumber: '919527510831',
+  secondaryPhone: '917887917935',
+  location: 'Ambegaon 411046, Pune, Maharashtra',
+  fssaiLicense: '215260880001120',
+  instagramHandle: '@nutra_ved',
+  instagramUrl: 'https://www.instagram.com/nutra_ved?igsi=OGxobTJzYWtybGRs',
+  formspreeEndpoint: '',
 
   colors: {
     primary: '#0F5132',

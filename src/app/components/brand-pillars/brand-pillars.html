@@ -1,8 +1,10 @@
-<section class="pillars">
-  <div class="pillars__grid">
-    <div class="pillars__item" *ngFor="let pillar of pillars">
-      <i [class]="pillar.icon" aria-hidden="true"></i>
-      <p>{{ pillar.text }}</p>
-    </div>
-  </div>
+<section class="pillars" aria-label="What NutraVed stands for">
+  <ul class="container pillars__grid" appReveal="stagger">
+    @for (pillar of pillars; track pillar.text) {
+      <li class="pillars__item">
+        <span class="pillars__icon"><i [class]="pillar.icon" aria-hidden="true"></i></span>
+        <p>{{ pillar.text }}</p>
+      </li>
+    }
+  </ul>
 </section>

@@ -1,34 +1,53 @@
-<section class="hero">
-  <div class="hero__decor hero__decor--one"></div>
-  <div class="hero__decor hero__decor--two"></div>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true"></div>
 
-  <div class="hero__inner">
+  <div class="container hero__inner">
     <div class="hero__content">
-      <span class="hero__badge">100% PURE &amp; NATURAL</span>
+      <div class="hero__badges">
+        <span class="hero__badge">100% Pure &amp; Natural</span>
+        <span class="hero__trust">
+          <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+          Free Home Delivery • Pune
+        </span>
+      </div>
 
-      <h1 class="hero__heading">
-        शुद्धता जी,<br>परंपरेची खरी ओळख!
+      <h1 id="hero-title" class="hero__heading">
+        <span class="hero__line"><span>शुद्धता जी,</span></span>
+        <span class="hero__line"><span>परंपरेची खरी ओळख!</span></span>
       </h1>
 
       <p class="hero__subtext">
-        Experience authentic homemade taste with premium,
-        natural and traditional products inspired by nature's wisdom.
+        Experience authentic homemade taste with Nutraवेद—Bilona-churned Desi Cow Ghee,
+        chemical-free organic jaggery, zero-preservative pickles, and traditional Khandeshi masalas.
       </p>
 
       <div class="hero__ctas">
-        <a href="#products" class="hero__btn hero__btn--primary">Explore Products</a>
-        <button class="hero__btn hero__btn--secondary" (click)="openEnquiry()">
+        <a href="#products" class="btn">Explore 19 Products</a>
+        <button type="button" class="btn btn--ghost" (click)="openEnquiry()">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
           Quick Enquiry
         </button>
       </div>
+
+      <dl class="hero__stats">
+        <div class="hero__stat"><dt>Pure Essentials</dt><dd>19+</dd></div>
+        <div class="hero__stat"><dt>Preservatives</dt><dd>0%</dd></div>
+        <div class="hero__stat"><dt>FSSAI</dt><dd>215260880001120</dd></div>
+      </dl>
     </div>
 
     <div class="hero__visual">
-      <div class="hero__visual-placeholder shadow-xl">
-        <img src="assets/images/hero/nutraved-brand-visual.jpg"
-          alt="Nutraved Pure Desi Cow Ghee, Jaggery & Authentic Spices"
-          class="w-full h-full object-cover rounded-[24px]" />
-      </div>
+      @defer (on immediate) {
+        <app-hero-stage-3d
+          [featuredProducts]="featuredProducts"
+          (inspectProduct)="onInspectProduct($event)">
+        </app-hero-stage-3d>
+      } @placeholder {
+        <div class="hero__skeleton">
+          <img src="products/cow-ghee-pack.webp" width="360" height="604"
+            alt="NutraVed Pure Desi Cow Ghee in a glass jar" />
+        </div>
+      }
     </div>
   </div>
 </section>

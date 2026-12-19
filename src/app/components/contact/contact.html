@@ -1,59 +1,90 @@
-<section class="contact">
-  <div class="contact__inner">
-    <h2>Get in Touch</h2>
-    <p>Reach us on WhatsApp, Instagram, or send an enquiry below.</p>
+<section class="contact section" aria-labelledby="contact-title">
+  <div class="container contact__inner">
+    <div class="contact__intro" appReveal>
+      <h2 id="contact-title" class="section-title">Get in Touch</h2>
+      <p class="section-lead">Reach us on WhatsApp, Instagram, or send an enquiry below.</p>
 
-    <form class="contact__form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+      <ul class="contact__channels">
+        <li>
+          <a [href]="'https://wa.me/' + site.whatsappNumber" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp us
+          </a>
+        </li>
+        <li>
+          <a [href]="site.instagramUrl" target="_blank" rel="noopener">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i> {{ site.instagramHandle }}
+          </a>
+        </li>
+        <li>
+          <a [href]="'tel:+' + site.whatsappNumber">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i> +91 95275 10831
+          </a>
+        </li>
+        <li class="contact__loc">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ site.location }}
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact__form" [formGroup]="form" (ngSubmit)="submit()" novalidate appReveal [revealDelay]="0.1">
       <div class="contact__field">
         <label for="name">Name</label>
-        <input id="name" type="text" formControlName="name" />
-        <small *ngIf="form.get('name')?.touched && form.get('name')?.invalid">
-          Name is required.
-        </small>
+        <input id="name" type="text" formControlName="name" autocomplete="name"
+          [attr.aria-invalid]="form.get('name')?.touched && form.get('name')?.invalid" />
+        @if (form.get('name')?.touched && form.get('name')?.invalid) {
+          <small role="alert">Name is required.</small>
+        }
       </div>
 
-      <div class="contact__field">
-        <label for="mobile">Mobile Number</label>
-        <input id="mobile" type="tel" formControlName="mobile" />
-        <small *ngIf="form.get('mobile')?.touched && form.get('mobile')?.invalid">
-          Enter a valid 10-digit mobile number.
-        </small>
-      </div>
+      <div class="contact__row">
+        <div class="contact__field">
+          <label for="mobile">Mobile Number</label>
+          <input id="mobile" type="tel" inputmode="numeric" formControlName="mobile" autocomplete="tel-national"
+            [attr.aria-invalid]="form.get('mobile')?.touched && form.get('mobile')?.invalid" />
+          @if (form.get('mobile')?.touched && form.get('mobile')?.invalid) {
+            <small role="alert">Enter a valid 10-digit mobile number.</small>
+          }
+        </div>
 
-      <div class="contact__field">
-        <label for="email">Email</label>
-        <input id="email" type="email" formControlName="email" />
-        <small *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
-          Enter a valid email address.
-        </small>
+        <div class="contact__field">
+          <label for="email">Email</label>
+          <input id="email" type="email" formControlName="email" autocomplete="email"
+            [attr.aria-invalid]="form.get('email')?.touched && form.get('email')?.invalid" />
+          @if (form.get('email')?.touched && form.get('email')?.invalid) {
+            <small role="alert">Enter a valid email address.</small>
+          }
+        </div>
       </div>
 
       <div class="contact__field">
         <label for="product">Product</label>
         <select id="product" formControlName="product">
           <option value="">Select a product (optional)</option>
-          <option *ngFor="let p of products" [value]="p.englishName">{{ p.englishName }}</option>
+          @for (p of products; track p.id) {
+            <option [value]="p.englishName">{{ p.englishName }}</option>
+          }
         </select>
       </div>
 
       <div class="contact__field">
         <label for="message">Message</label>
-        <textarea id="message" rows="4" formControlName="message"></textarea>
-        <small *ngIf="form.get('message')?.touched && form.get('message')?.invalid">
-          Message is required.
-        </small>
+        <textarea id="message" rows="4" formControlName="message"
+          [attr.aria-invalid]="form.get('message')?.touched && form.get('message')?.invalid"></textarea>
+        @if (form.get('message')?.touched && form.get('message')?.invalid) {
+          <small role="alert">Message is required.</small>
+        }
       </div>
 
-      <button class="contact__submit" type="submit" [disabled]="state === 'loading'">
+      <button class="btn contact__submit" type="submit" [disabled]="state === 'loading'">
         {{ state === 'loading' ? 'Sending...' : 'Submit Enquiry' }}
       </button>
 
-      <p class="contact__success" *ngIf="state === 'success'">
-        Thank you! Your enquiry has been submitted successfully.
-      </p>
-      <p class="contact__error" *ngIf="state === 'error'">
-        We couldn't submit your enquiry right now. Please contact us on WhatsApp.
-      </p>
+      @if (state === 'success') {
+        <p class="contact__success" role="status">Thank you! Your enquiry has been submitted successfully.</p>
+      }
+      @if (state === 'error') {
+        <p class="contact__error" role="alert">We couldn't submit your enquiry right now. Please contact us on WhatsApp.</p>
+      }
     </form>
   </div>
 </section>

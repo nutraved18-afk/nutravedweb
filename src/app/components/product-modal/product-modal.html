@@ -1,0 +1,118 @@
+@if (product) {
+  <div class="pmodal" role="dialog" aria-modal="true" [attr.aria-label]="product.englishName" (click)="close()">
+    <div class="pmodal__panel" #panel tabindex="-1" data-lenis-prevent (click)="$event.stopPropagation()" (keydown)="onKeydown($event)">
+      <button #closeBtn type="button" class="pmodal__close" aria-label="Close product details" (click)="close()">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="pmodal__grid">
+        <!-- Photo stage with gentle tilt -->
+        <div
+          class="pmodal__stage"
+          [class.pmodal__stage--ingredient]="product.imageKind === 'ingredient'"
+          [style.--accent]="product.accentColor || '#D4A373'"
+          (pointermove)="onStageMove($event)"
+          (pointerleave)="onStageLeave()">
+          <div class="pmodal__card-3d" [style.transform]="tiltTransform()">
+            <img
+              [src]="product.image"
+              [alt]="product.englishName + ' - ' + product.name"
+              [style.--zoom]="product.imageZoom || 1"
+              width="480" height="600" />
+          </div>
+
+          @if (product.highlights?.length) {
+            <div class="pmodal__highlights">
+              @for (h of product.highlights; track h) {
+                <span class="pmodal__highlight-badge">
+                  <i class="fa-solid fa-check" aria-hidden="true"></i> {{ h }}
+                </span>
+              }
+            </div>
+          }
+        </div>
+
+        <!-- Details & pack selector -->
+        <div class="pmodal__content">
+          <span class="pmodal__category">{{ product.category }}</span>
+          <h2 class="pmodal__title">{{ product.name }}</h2>
+          <p class="pmodal__subtitle">{{ product.englishName }}</p>
+
+          <p class="pmodal__desc">{{ product.description }}</p>
+
+          @if (product.benefits?.length) {
+            <div class="pmodal__section">
+              <h3>Key Benefits</h3>
+              <ul class="pmodal__benefits">
+                @for (b of product.benefits; track b) {
+                  <li>{{ b }}</li>
+                }
+              </ul>
+            </div>
+          }
+
+          @if (product.ingredients?.length) {
+            <div class="pmodal__section">
+              <h3>Pure Ingredients</h3>
+              <div class="pmodal__chips">
+                @for (ing of product.ingredients; track ing) {
+                  <span class="pmodal__chip">{{ ing }}</span>
+                }
+              </div>
+            </div>
+          }
+
+          @if (product.priceList?.length) {
+            <div class="pmodal__section">
+              <h3>Select Pack Size</h3>
+              <div class="pmodal__variants">
+                @for (v of product.priceList; track v.size) {
+                  <button
+                    type="button"
+                    class="pmodal__variant"
+                    [class.pmodal__variant--active]="selectedVariant()?.size === v.size"
+                    [attr.aria-pressed]="selectedVariant()?.size === v.size"
+                    (click)="selectVariant(v)">
+                    <span>{{ v.size }}</span>
+                    <strong>₹{{ v.price }}</strong>
+                  </button>
+                }
+              </div>
+            </div>
+          } @else if (product.offerNote) {
+            <div class="pmodal__enquiry-note">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              {{ product.offerNote }}
+            </div>
+          }
+
+          <div class="pmodal__actions">
+            @if (product.priceList?.length) {
+              <div class="pmodal__qty">
+                <button type="button" (click)="decrementQty()" aria-label="Decrease quantity">−</button>
+                <span aria-live="polite">{{ quantity() }}</span>
+                <button type="button" (click)="incrementQty()" aria-label="Increase quantity">+</button>
+              </div>
+            }
+
+            <button type="button" class="pmodal__order-btn" (click)="orderOnWhatsapp()">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              @if (selectedVariant(); as v) {
+                <span>Order {{ v.size }} • ₹{{ v.price * quantity() }}</span>
+              } @else {
+                <span>Enquire on WhatsApp</span>
+              }
+            </button>
+          </div>
+
+          @if (product.instagramPostUrl) {
+            <a class="pmodal__ig-link" [href]="product.instagramPostUrl" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              View original post on &#64;nutra_ved
+            </a>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+}

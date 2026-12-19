@@ -1,28 +1,76 @@
-<article class="product-card">
-  <div class="product-card__image">
-    <img *ngIf="!imageFailed" [src]="product.image" [alt]="product.englishName + ' - ' + product.name" loading="lazy"
-      (error)="onImageError()" />
-    <div class="product-card__fallback" *ngIf="imageFailed">
-      <i class="fa-solid fa-leaf" aria-hidden="true"></i>
-    </div>
+<article
+  class="card"
+  [class.card--ingredient]="isIngredient"
+  [style.--accent]="product.accentColor || '#D4A373'"
+  (click)="openQuickView()">
+
+  <div
+    class="card__media"
+    [style.transform]="tilt()"
+    (pointermove)="onPointerMove($event)"
+    (pointerleave)="onPointerLeave()">
+    @if (!imageFailed) {
+      <img
+        class="card__img"
+        [src]="product.image"
+        [alt]="product.englishName + ' - ' + product.name"
+        [style.--zoom]="product.imageZoom || 1"
+        width="480" height="600" loading="lazy" decoding="async"
+        (error)="onImageError()" />
+    } @else {
+      <div class="card__fallback"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+    }
+
+    @if (product.highlights?.length) {
+      <span class="card__highlight">{{ product.highlights![0] }}</span>
+    }
+    @if (isIngredient) {
+      <span class="card__note">Ingredients shown</span>
+    }
+
+    <button
+      type="button"
+      class="card__quick"
+      (click)="openQuickView($event)"
+      [attr.aria-label]="'Quick view ' + product.englishName">
+      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+      Quick View
+    </button>
   </div>
 
-  <span class="product-card__category">{{ product.category }}</span>
-  <h3 class="product-card__name">{{ product.name }}</h3>
-  <p class="product-card__english">{{ product.englishName }}</p>
-  <p class="product-card__desc">{{ product.description }}</p>
+  <div class="card__body">
+    <span class="card__category">{{ product.category }}</span>
+    <h3 class="card__name">{{ product.name }}</h3>
+    <p class="card__english">{{ product.englishName }}</p>
+    <p class="card__desc">{{ product.description }}</p>
 
-  <div class="product-card__prices" *ngIf="product.priceList?.length">
-    <div class="flex flex-wrap gap-2 my-2">
-      <span *ngFor="let p of product.priceList"
-        class="px-2.5 py-1 text-xs font-semibold rounded-full bg-[#0F5132]/10 text-[#0F5132]">
-        {{ p.size }} - ₹{{ p.price }}
-      </span>
+    <div class="card__prices">
+      @if (product.priceList?.length) {
+        @for (p of product.priceList; track p.size) {
+          <button
+            type="button"
+            class="card__price"
+            [class.card__price--active]="selectedVariant()?.size === p.size"
+            [attr.aria-pressed]="selectedVariant()?.size === p.size"
+            (click)="selectVariant(p, $event)">
+            {{ p.size }} <b>₹{{ p.price }}</b>
+          </button>
+        }
+      } @else {
+        <span class="card__launch">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          New Launch • Price on Enquiry
+        </span>
+      }
     </div>
-  </div>
 
-  <button class="product-card__cta" (click)="order()">
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-    Order on WhatsApp
-  </button>
+    <button type="button" class="card__cta" (click)="order($event)">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      @if (selectedVariant(); as v) {
+        <span>Order {{ v.size }} • ₹{{ v.price }}</span>
+      } @else {
+        <span>Order on WhatsApp</span>
+      }
+    </button>
+  </div>
 </article>

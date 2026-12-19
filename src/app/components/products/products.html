@@ -1,13 +1,61 @@
-<section class="products">
-  <div class="products__inner">
-    <h2 class="products__title">Our Products</h2>
-    <p class="products__subtitle">
-      Traditional recipes, natural ingredients, made the way nature intended.
-    </p>
-
-    <div class="products__grid">
-      <app-product-card *ngFor="let product of products" [product]="product">
-      </app-product-card>
+<section class="products section" aria-labelledby="products-title">
+  <div class="container">
+    <div class="products__header" appReveal>
+      <span class="eyebrow">Curated from &#64;nutra_ved</span>
+      <h2 id="products-title" class="section-title">Our Authentic Collection</h2>
+      <p class="section-lead">
+        All 19 traditional essentials—crafted with pure ingredients, zero preservatives, and free home delivery in Pune.
+      </p>
     </div>
+
+    <div class="products__toolbar">
+      <div class="products__filters" role="group" aria-label="Filter products by category">
+        @for (cat of categories(); track cat.label) {
+          <button
+            type="button"
+            class="products__chip"
+            [class.products__chip--active]="selectedCategory() === cat.label"
+            [attr.aria-pressed]="selectedCategory() === cat.label"
+            (click)="setCategory(cat.label)">
+            {{ cat.label }}
+            <span class="products__count">{{ cat.count }}</span>
+          </button>
+        }
+      </div>
+
+      <label class="products__search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input
+          type="search"
+          name="q"
+          [ngModel]="searchQuery()"
+          (ngModelChange)="onSearchChange($event)"
+          placeholder="Search ghee, jaggery, lonche, masala..."
+          aria-label="Search products" />
+      </label>
+    </div>
+
+    <p class="sr-only" role="status" aria-live="polite">{{ filteredProducts().length }} products shown</p>
+
+    @if (filteredProducts().length) {
+      <div class="products__grid">
+        @for (product of filteredProducts(); track product.id; let i = $index) {
+          <app-product-card
+            appReveal
+            [revealDelay]="(i % 4) * 0.06"
+            [product]="product"
+            (quickView)="onQuickView($event)">
+          </app-product-card>
+        }
+      </div>
+    } @else {
+      <div class="products__empty">
+        <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+        <p>No products matched "{{ searchQuery() }}". Try clearing your filter.</p>
+        <button type="button" class="btn btn--ghost" (click)="setCategory('All'); onSearchChange('')">
+          Show All Products
+        </button>
+      </div>
+    }
   </div>
 </section>

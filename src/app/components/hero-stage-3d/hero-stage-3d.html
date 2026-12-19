@@ -1,0 +1,61 @@
+<div
+  #stage
+  class="stage"
+  [class.stage--3d]="ready()"
+  (pointermove)="onPointerMove($event)"
+  (pointerleave)="onPointerLeave()"
+  (pointerdown)="onPointerDown($event)"
+  (pointerup)="onPointerUp($event)">
+
+  <div class="stage__arch" aria-hidden="true"></div>
+
+  <div #canvasHost class="stage__canvas" [class.stage__canvas--on]="ready()"></div>
+
+  @if (activeProduct; as product) {
+    <figure class="stage__static" [class.stage__static--off]="ready()">
+      <img
+        class="stage__photo"
+        [src]="product.image"
+        [alt]="product.englishName + ' — ' + product.name"
+        [style.--zoom]="product.imageZoom || 1"
+        width="480" height="600" />
+    </figure>
+
+    <div class="stage__caption" aria-live="polite">
+      <div class="stage__meta">
+        <span class="stage__pill">{{ product.category }}</span>
+        <strong>{{ product.englishName }}</strong>
+        @if (product.priceList?.length) {
+          <small>From ₹{{ product.priceList![0].price }} • {{ product.priceList![0].size }}</small>
+        } @else {
+          <small>Enquire for pricing</small>
+        }
+      </div>
+      <button type="button" class="stage__quick" (click)="openActiveProduct()">
+        Quick View
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  }
+
+  <div class="stage__nav">
+    <button type="button" class="stage__arrow" (click)="step(-1)" aria-label="Previous product">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <div class="stage__dots" role="tablist" aria-label="Featured products">
+      @for (item of featuredProducts; track item.id; let i = $index) {
+        <button
+          type="button"
+          role="tab"
+          class="stage__dot"
+          [class.stage__dot--active]="activeIndex() === i"
+          [attr.aria-selected]="activeIndex() === i"
+          [attr.aria-label]="item.englishName"
+          (click)="select(i)"></button>
+      }
+    </div>
+    <button type="button" class="stage__arrow" (click)="step(1)" aria-label="Next product">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+</div>

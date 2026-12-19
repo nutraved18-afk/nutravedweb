@@ -1,0 +1,763 @@
+[
+  {
+    "id": "cow-ghee",
+    "name": "शुद्ध गायीचे तूप",
+    "englishName": "Pure Desi Cow Ghee",
+    "category": "Pure Ghee",
+    "description": "Crafted from pure desi cow milk using the traditional Bilona method. Rich in aroma and wholesome nutrition with zero preservatives or additives—ideal for daily meals, chapatis, and holistic wellness.",
+    "benefits": [
+      "Prepared using the traditional Bilona churning method",
+      "Rich natural aroma, golden texture, and authentic homemade taste",
+      "Supports immunity, digestion, and everyday family nutrition",
+      "100% pure cow milk with zero preservatives or additives"
+    ],
+    "ingredients": [
+      "100% Pure Desi Cow Milk Fat"
+    ],
+    "highlights": [
+      "Bilona Method",
+      "No Preservatives",
+      "No Additives",
+      "FSSAI Certified"
+    ],
+    "availableSizes": [
+      "500ml",
+      "1ltr"
+    ],
+    "priceList": [
+      {
+        "size": "500ml",
+        "price": 400
+      },
+      {
+        "size": "1ltr",
+        "price": 800
+      }
+    ],
+    "offerNote": "Free Home Delivery available on orders; special festive pricing featured on @nutra_ved.",
+    "image": "products/cow-ghee-pack.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/Dcpb-vgCMrq/",
+    "accentColor": "#D4A373",
+    "imageKind": "pack"
+  },
+  {
+    "id": "jaggery-cubes",
+    "name": "नैसर्गिक गुळ क्यूब्स",
+    "englishName": "Natural Jaggery Cubes",
+    "category": "Natural Sweeteners",
+    "description": "Chemical-free, unrefined organic jaggery formed into convenient bite-sized cubes. Retains natural iron and minerals while delivering clean energy and authentic traditional sweetness.",
+    "benefits": [
+      "100% chemical-free and unrefined natural sweetener",
+      "Rich in natural minerals and aids healthy digestion",
+      "Convenient cube format for daily tea, milk, and sweets"
+    ],
+    "ingredients": [
+      "Pure Organic Sugarcane Juice"
+    ],
+    "highlights": [
+      "100% Natural",
+      "No Chemicals",
+      "Mineral Rich"
+    ],
+    "availableSizes": [
+      "250gm",
+      "500gm",
+      "1kg"
+    ],
+    "priceList": [
+      {
+        "size": "250gm",
+        "price": 60
+      },
+      {
+        "size": "500gm",
+        "price": 110
+      },
+      {
+        "size": "1kg",
+        "price": 200
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/jaggery-cubes.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#B87333",
+    "imageKind": "pack"
+  },
+  {
+    "id": "jaggery-bricks",
+    "name": "गुळ ढेप",
+    "englishName": "Jaggery Bricks",
+    "category": "Natural Sweeteners",
+    "description": "Traditional unrefined organic jaggery brick (Gul Dhep) slow-prepared without chemicals or bleaching agents. Delivers rich caramel warmth for classic Maharashtrian recipes and everyday cooking.",
+    "benefits": [
+      "Unrefined traditional block preserving natural sugarcane goodness",
+      "Provides sustained natural energy without refined sugar",
+      "Ideal for Puran Poli, Laddoos, and festive sweets"
+    ],
+    "ingredients": [
+      "Pure Organic Sugarcane Juice"
+    ],
+    "highlights": [
+      "100% Natural",
+      "No Chemicals",
+      "Traditional Block"
+    ],
+    "availableSizes": [
+      "1kg"
+    ],
+    "priceList": [
+      {
+        "size": "1kg",
+        "price": 130
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/jaggery-bricks.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#A86428",
+    "imageKind": "pack"
+  },
+  {
+    "id": "jaggery-powder",
+    "name": "गुळ पावडर",
+    "englishName": "Jaggery Powder",
+    "category": "Natural Sweeteners",
+    "description": "Finely granulated pure organic jaggery powder with zero chemicals. Dissolves effortlessly in tea, coffee, smoothies, and desserts as a wholesome replacement for refined white sugar.",
+    "benefits": [
+      "Free-flowing natural powder for instant daily sweetening",
+      "Zero chemicals, zero artificial bleaching",
+      "Supports digestion and provides natural mineral nourishment"
+    ],
+    "ingredients": [
+      "Pure Organic Sugarcane Juice"
+    ],
+    "highlights": [
+      "100% Natural",
+      "No Chemicals",
+      "Sugar Alternative"
+    ],
+    "availableSizes": [
+      "1kg"
+    ],
+    "priceList": [
+      {
+        "size": "1kg",
+        "price": 150
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/jaggery-powder.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#C68B3E",
+    "imageKind": "ingredient"
+  },
+  {
+    "id": "limbu-lonche",
+    "name": "लिंबू क्रश लोणचे",
+    "englishName": "Limbu Crush Lonche",
+    "category": "Pickles & Preserves",
+    "description": "Signature homemade sweet-and-tangy lemon crush pickle crafted with fresh lemons and organic jaggery. Zero oil, zero refined sugar, and zero preservatives—enjoy it just like a healthy jam with bread, chapati, or meals.",
+    "benefits": [
+      "Made with organic jaggery instead of refined sugar",
+      "Zero oil and zero artificial preservatives or colours",
+      "Versatile jam-like texture great with chapati, bread, and meals"
+    ],
+    "ingredients": [
+      "Fresh Limbu (Lemon)",
+      "Organic Jaggery",
+      "Salt",
+      "Mirchi Powder"
+    ],
+    "highlights": [
+      "No Preservatives",
+      "No Sugar",
+      "No Oil",
+      "Organic Jaggery"
+    ],
+    "availableSizes": [
+      "300gm"
+    ],
+    "priceList": [
+      {
+        "size": "300gm",
+        "price": 120
+      }
+    ],
+    "offerNote": "Bestseller featured across @nutra_ved.",
+    "image": "products/limbu-lonche.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/Dcpb-vgCMrq/",
+    "accentColor": "#C99A2E",
+    "imageKind": "pack"
+  },
+  {
+    "id": "kairy-lonche",
+    "name": "कैरी लोणचे",
+    "englishName": "Kairy Lonche (Raw Mango Pickle)",
+    "category": "Pickles & Preserves",
+    "description": "Authentic homemade raw mango pickle prepared with handpicked tart mangoes and traditional aromatic spices. Honest home-style taste with zero preservatives, zero artificial colours, and zero refined sugar.",
+    "benefits": [
+      "Prepared with fresh raw mangoes and traditional spices",
+      "Zero preservatives, zero artificial colours, and zero refined sugar",
+      "Brings classic Maharashtrian homemade zest to every meal"
+    ],
+    "ingredients": [
+      "Fresh Raw Mango (Kairy)",
+      "Traditional Spice Blend",
+      "Edible Oil",
+      "Salt"
+    ],
+    "highlights": [
+      "No Preservatives",
+      "No Colours",
+      "No Sugar",
+      "Purely Homemade"
+    ],
+    "availableSizes": [
+      "300gm"
+    ],
+    "priceList": [],
+    "offerNote": "New launch on @nutra_ved — Message on WhatsApp for pricing & pack details.",
+    "image": "products/kairy-lonche.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/De8zNOtNPkE/",
+    "accentColor": "#B83B24",
+    "imageKind": "pack"
+  },
+  {
+    "id": "avla-muramba",
+    "name": "आवळा मुरंबा",
+    "englishName": "Avla Muramba (Gooseberry Preserve)",
+    "category": "Pickles & Preserves",
+    "description": "Traditional golden Indian gooseberry (Amla) preserve crafted naturally without refined sugar, artificial colours, or preservatives. A delicious immunity-boosting daily treat for the whole family.",
+    "benefits": [
+      "Rich natural source of Vitamin C and antioxidants from fresh Amla",
+      "Crafted without refined sugar, preservatives, or artificial colours",
+      "Supports immunity, digestion, and daily vitality"
+    ],
+    "ingredients": [
+      "Fresh Indian Gooseberry (Avla)",
+      "Natural Sweetener",
+      "Traditional Aromatics"
+    ],
+    "highlights": [
+      "No Preservatives",
+      "No Colours",
+      "No Sugar",
+      "Immunity Rich"
+    ],
+    "availableSizes": [
+      "300gm"
+    ],
+    "priceList": [],
+    "offerNote": "New launch on @nutra_ved — Message on WhatsApp for pricing & pack details.",
+    "image": "products/avla-muramba.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/De8zNOtNPkE/",
+    "accentColor": "#D99B26",
+    "imageKind": "pack"
+  },
+  {
+    "id": "limbu-mirchi-lonche",
+    "name": "लिंबू मिरची लोणचे",
+    "englishName": "Limbu Mirchi Lonche (Lemon Chilli Pickle)",
+    "category": "Pickles & Preserves",
+    "description": "Fiery and tangy homemade lemon and green chilli pickle crafted with real ingredients and zero shortcuts. Free from preservatives, artificial colours, and refined sugar.",
+    "benefits": [
+      "Bold balance of zesty lemon and crisp green chillies",
+      "Zero preservatives, zero artificial colours, and zero sugar",
+      "Elevates everyday dal-rice, parathas, and thalis"
+    ],
+    "ingredients": [
+      "Fresh Lemons (Limbu)",
+      "Green Chillies (Mirchi)",
+      "Traditional Spices",
+      "Salt"
+    ],
+    "highlights": [
+      "No Preservatives",
+      "No Colours",
+      "No Sugar",
+      "Purely Homemade"
+    ],
+    "availableSizes": [
+      "300gm"
+    ],
+    "priceList": [],
+    "offerNote": "New launch on @nutra_ved — Message on WhatsApp for pricing & pack details.",
+    "image": "products/limbu-mirchi-lonche.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/De8zNOtNPkE/",
+    "accentColor": "#4B7F32",
+    "imageKind": "pack"
+  },
+  {
+    "id": "kala-masala",
+    "name": "काळा मसाला",
+    "englishName": "Kala Masala",
+    "category": "Authentic Spices",
+    "description": "Traditional Khandeshi & Maharashtrian roasted dark spice blend crafted in small batches without artificial colours or preservatives. Adds deep, smoky complexity to authentic curries and vegetables.",
+    "benefits": [
+      "Slow-roasted whole spices for authentic Maharashtrian depth",
+      "Zero artificial colours, zero preservatives, hygienically packed",
+      "Signature smoky aroma for usal, amti, and festive curries"
+    ],
+    "ingredients": [
+      "Roasted Whole Spices",
+      "Dry Coconut",
+      "Cloves",
+      "Cinnamon",
+      "Black Pepper",
+      "Coriander Seeds"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Traditional Roast"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 80
+      },
+      {
+        "size": "250gm",
+        "price": 200
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/kala-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#5C4033",
+    "imageKind": "pack"
+  },
+  {
+    "id": "garam-masala",
+    "name": "गरम मसाला",
+    "englishName": "Garam Masala",
+    "category": "Authentic Spices",
+    "description": "Freshly ground aromatic blend of premium whole spices prepared in the traditional homemade style. Enhances everyday sabzis, dals, and biryanis with warm fragrance and pure taste.",
+    "benefits": [
+      "Balanced warming spice blend ground from whole spices",
+      "Zero artificial colours or chemical anti-caking agents",
+      "Fresh, pure, and hygienic everyday kitchen essential"
+    ],
+    "ingredients": [
+      "Cardamom",
+      "Cinnamon",
+      "Cloves",
+      "Black Pepper",
+      "Cumin",
+      "Bay Leaf"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Fresh & Hygienic"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 60
+      },
+      {
+        "size": "250gm",
+        "price": 150
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/garam-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#8B5A2B",
+    "imageKind": "pack"
+  },
+  {
+    "id": "lal-masala",
+    "name": "लाल मसाला",
+    "englishName": "Lal Masala",
+    "category": "Authentic Spices",
+    "description": "Vibrant, authentic Khandeshi-style red chilli spice blend made from sun-dried chillies and pure aromatics. Delivers rich natural colour and balanced heat without artificial dyes.",
+    "benefits": [
+      "Naturally rich crimson colour with zero artificial dyes",
+      "Balanced spice heat for everyday curries and stir-fries",
+      "Prepared using traditional stone/slow grinding methods"
+    ],
+    "ingredients": [
+      "Sun-Dried Red Chillies",
+      "Coriander",
+      "Cumin",
+      "Traditional Whole Spices"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Homemade Taste"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 60
+      },
+      {
+        "size": "250gm",
+        "price": 150
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/lal-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#C0392B",
+    "imageKind": "pack"
+  },
+  {
+    "id": "kashmiri-tarang-masala",
+    "name": "काश्मिरी तरंग मसाला",
+    "englishName": "Kashmiri Tarang Masala",
+    "category": "Authentic Spices",
+    "description": "Mild-heat, vibrant red Kashmiri chilli blend designed to give gravies, paneer, and tandoori dishes a rich restaurant-grade natural colour and velvety flavour.",
+    "benefits": [
+      "Delivers vibrant natural crimson hue with gentle, family-friendly heat",
+      "Zero synthetic colourants or preservatives",
+      "Ideal for rich gravies, tadka, and festive dishes"
+    ],
+    "ingredients": [
+      "Premium Kashmiri Red Chillies",
+      "Selected Aromatic Spices"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "Mild Heat",
+      "Rich Natural Hue"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 70
+      },
+      {
+        "size": "250gm",
+        "price": 170
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/kashmiri-tarang-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#B03024",
+    "imageKind": "pack"
+  },
+  {
+    "id": "turmeric-powder",
+    "name": "हळद पावडर",
+    "englishName": "Turmeric Powder (Halad)",
+    "category": "Authentic Spices",
+    "description": "Pure golden turmeric powder rich in natural curcumin and earthy aroma. Carefully milled without fillers or synthetic yellow dye for daily cooking and golden milk immunity.",
+    "benefits": [
+      "100% pure golden halad with zero added starch or colour",
+      "Naturally supports immunity and anti-inflammatory wellness",
+      "Warm, earthy aroma for curries and haldi doodh"
+    ],
+    "ingredients": [
+      "100% Pure Dried Turmeric Rhizomes"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Immunity Booster"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 40
+      },
+      {
+        "size": "250gm",
+        "price": 100
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/turmeric-powder.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#D49B1A",
+    "imageKind": "pack",
+    "imageZoom": 1.14
+  },
+  {
+    "id": "coriander-powder",
+    "name": "धना पावडर",
+    "englishName": "Coriander Powder (Dhana)",
+    "category": "Authentic Spices",
+    "description": "Freshly milled fragrant coriander seed powder that brings bright citrusy warmth and natural body to Indian curries, chutneys, and dry vegetable dishes.",
+    "benefits": [
+      "Freshly ground from clean, aromatic whole coriander seeds",
+      "Aids natural digestion and balances spicy gravies",
+      "Zero fillers, zero preservatives"
+    ],
+    "ingredients": [
+      "100% Pure Whole Coriander Seeds"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "Freshly Ground",
+      "Pure & Hygienic"
+    ],
+    "availableSizes": [
+      "100gm",
+      "250gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 30
+      },
+      {
+        "size": "250gm",
+        "price": 75
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/coriander-powder.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#9C8444",
+    "imageKind": "pack",
+    "imageZoom": 1.14
+  },
+  {
+    "id": "tea-masala",
+    "name": "चहा मसाला",
+    "englishName": "Tea Masala",
+    "category": "Specialty Masalas",
+    "description": "Aromatic chai spice blend of green cardamom, cinnamon, dry ginger, cloves, and nutmeg—crafted to turn every cup of morning and evening chaha into a soothing traditional ritual.",
+    "benefits": [
+      "Infuses rich warmth and soothing spice aroma into daily chai",
+      "Made with real cardamom, cinnamon, and ginger—no artificial flavours",
+      "Just a pinch transforms an entire pot of tea"
+    ],
+    "ingredients": [
+      "Green Cardamom",
+      "Cinnamon",
+      "Dry Ginger (Sunth)",
+      "Cloves",
+      "Black Pepper",
+      "Nutmeg"
+    ],
+    "highlights": [
+      "No Artificial Flavours",
+      "Immunity Warming",
+      "Authentic Chai"
+    ],
+    "availableSizes": [
+      "50gm",
+      "100gm"
+    ],
+    "priceList": [
+      {
+        "size": "50gm",
+        "price": 50
+      },
+      {
+        "size": "100gm",
+        "price": 100
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/tea-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#8C583A",
+    "imageKind": "ingredient",
+    "imageZoom": 1.3
+  },
+  {
+    "id": "biryani-masala",
+    "name": "बिर्याणी मसाला",
+    "englishName": "Biryani Masala",
+    "category": "Specialty Masalas",
+    "description": "Chef-grade royal aromatic biryani spice blend crafted from whole star anise, shahi jeera, cardamom, and mace. Brings unmistakable festive fragrance to veg, paneer, and meat biryanis.",
+    "benefits": [
+      "Layered royal aroma with balanced whole-spice complexity",
+      "Zero synthetic essence, zero artificial colours",
+      "Ideal for dum biryani, pulao, and festive rice dishes"
+    ],
+    "ingredients": [
+      "Star Anise",
+      "Shahi Jeera",
+      "Green & Black Cardamom",
+      "Cinnamon",
+      "Mace",
+      "Bay Leaf"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Royal Aroma"
+    ],
+    "availableSizes": [
+      "50gm",
+      "100gm"
+    ],
+    "priceList": [
+      {
+        "size": "50gm",
+        "price": 50
+      },
+      {
+        "size": "100gm",
+        "price": 100
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/biryani-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#B87A24",
+    "imageKind": "ingredient",
+    "imageZoom": 1.3
+  },
+  {
+    "id": "chicken-masala",
+    "name": "चिकन मसाला",
+    "englishName": "Chicken Masala",
+    "category": "Specialty Masalas",
+    "description": "Savory traditional Maharashtrian spice blend tailored for flavourful chicken curries, dry roasts, and rassa gravies—crafted cleanly with zero artificial colours or MSG.",
+    "benefits": [
+      "Rich homemade flavour for both curry and dry chicken preparations",
+      "Zero artificial colours, zero preservatives, zero MSG",
+      "Slow-roasted spices for deep appetizing aroma"
+    ],
+    "ingredients": [
+      "Red Chillies",
+      "Coriander",
+      "Garlic",
+      "Roasted Whole Spices",
+      "Turmeric"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Homemade Style"
+    ],
+    "availableSizes": [
+      "50gm",
+      "100gm"
+    ],
+    "priceList": [
+      {
+        "size": "50gm",
+        "price": 30
+      },
+      {
+        "size": "100gm",
+        "price": 60
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/chicken-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#B83B28",
+    "imageKind": "ingredient",
+    "imageZoom": 1.3
+  },
+  {
+    "id": "mutton-masala",
+    "name": "मटण मसाला",
+    "englishName": "Mutton Masala",
+    "category": "Specialty Masalas",
+    "description": "Rich, bold roasted spice blend specially crafted for traditional slow-cooked mutton rassa and sukka dishes. Authentic homemade warmth without artificial colours or preservatives.",
+    "benefits": [
+      "Deep roasted spice profile crafted for rich mutton gravies",
+      "Zero artificial colours or chemical preservatives",
+      "Authentic Maharashtrian kitchen-style finish"
+    ],
+    "ingredients": [
+      "Roasted Whole Spices",
+      "Red Chillies",
+      "Coriander",
+      "Black Pepper",
+      "Cloves",
+      "Nutmeg"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Rich Roasted Blend"
+    ],
+    "availableSizes": [
+      "50gm",
+      "100gm"
+    ],
+    "priceList": [
+      {
+        "size": "50gm",
+        "price": 40
+      },
+      {
+        "size": "100gm",
+        "price": 80
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/mutton-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#8F2D1E",
+    "imageKind": "ingredient",
+    "imageZoom": 1.3
+  },
+  {
+    "id": "kanda-lasun-masala",
+    "name": "कांदा-लसूण मसाला",
+    "englishName": "Kanda Lasun Masala",
+    "category": "Specialty Masalas",
+    "description": "Classic Maharashtrian caramelized onion and garlic spice blend. Adds instant punchy homemade flavour to misal, pithla, bhaji, and everyday Maharashtrian curries.",
+    "benefits": [
+      "Authentic onion-garlic richness with traditional spices",
+      "Zero artificial colours, zero preservatives",
+      "Essential everyday condiment for Maharashtrian households"
+    ],
+    "ingredients": [
+      "Dehydrated Onion",
+      "Garlic",
+      "Red Chillies",
+      "Roasted Whole Spices"
+    ],
+    "highlights": [
+      "No Artificial Colors",
+      "No Preservatives",
+      "Maharashtrian Classic"
+    ],
+    "availableSizes": [
+      "100gm",
+      "200gm"
+    ],
+    "priceList": [
+      {
+        "size": "100gm",
+        "price": 50
+      },
+      {
+        "size": "200gm",
+        "price": 100
+      }
+    ],
+    "offerNote": "Free Home Delivery available.",
+    "image": "products/kanda-lasun-masala.webp",
+    "instagramPostUrl": "https://www.instagram.com/nutra_ved/p/DbqqLu-Nb5-/",
+    "accentColor": "#9E3B4A",
+    "imageKind": "ingredient",
+    "imageZoom": 1.15
+  }
+]

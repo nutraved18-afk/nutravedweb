@@ -1,9 +1,18 @@
+<a class="skip-link" href="#main">Skip to content</a>
 <app-navbar></app-navbar>
-<app-hero id="home"></app-hero>
-<app-brand-pillars></app-brand-pillars>
-<app-about id="about"></app-about>
-<app-products id="products"></app-products>
-<app-cta></app-cta>
-<app-contact id="contact"></app-contact>
+<main id="main">
+  <app-hero id="home" (inspectProduct)="openProductModal($event)"></app-hero>
+  <app-brand-pillars></app-brand-pillars>
+  <app-craft-showcase id="craft"></app-craft-showcase>
+  <app-about id="about"></app-about>
+  <app-products id="products" (selectProduct)="openProductModal($event)"></app-products>
+  <app-cta></app-cta>
+  <app-contact id="contact"></app-contact>
+</main>
 <app-footer></app-footer>
 <app-instagram-float></app-instagram-float>
+
+<app-product-modal
+  [product]="activeModalProduct()"
+  (closed)="closeProductModal()">
+</app-product-modal>

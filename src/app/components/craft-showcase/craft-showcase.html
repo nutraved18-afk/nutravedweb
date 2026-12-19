@@ -1,0 +1,45 @@
+<section class="craft section wave-top" #sectionRoot aria-labelledby="craft-title">
+  <div class="container">
+    <div class="craft__header" appReveal>
+      <span class="eyebrow">The NutraVed Standard</span>
+      <h2 id="craft-title" class="section-title">Pure Ingredients. Traditional Craftsmanship.</h2>
+      <p class="section-lead">
+        Scroll through our four foundational pillars—from Bilona-churned cow ghee to stone-milled
+        Khandeshi spices and organic jaggery.
+      </p>
+    </div>
+
+    <div class="craft__layout">
+      <div class="craft__pin" aria-hidden="true">
+        <div class="craft__frame">
+          @for (step of steps; track step.id; let i = $index) {
+            <img
+              class="craft__photo"
+              [class.craft__photo--on]="activeStep() === i"
+              [src]="step.image" width="480" height="600" loading="lazy" alt="" />
+          }
+        </div>
+        <p class="craft__badge-live">{{ steps[activeStep()].badge }}</p>
+      </div>
+
+      <ol class="craft__steps">
+        @for (step of steps; track step.id; let i = $index) {
+          <li class="craft__step" [class.craft__step--active]="activeStep() === i" [style.--accent]="step.accent" appReveal>
+            <figure class="craft__inline">
+              <img [src]="step.image" [alt]="step.imageAlt" width="480" height="600" loading="lazy" />
+            </figure>
+            <div class="craft__card">
+              <div class="craft__card-top">
+                <span class="craft__tag">{{ step.tag }}</span>
+                <span class="craft__badge">{{ step.badge }}</span>
+              </div>
+              <h3>{{ step.title }}</h3>
+              <p class="craft__marathi">{{ step.marathiTitle }}</p>
+              <p class="craft__desc">{{ step.description }}</p>
+            </div>
+          </li>
+        }
+      </ol>
+    </div>
+  </div>
+</section>

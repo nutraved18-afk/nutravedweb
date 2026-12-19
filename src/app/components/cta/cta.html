@@ -1,8 +1,9 @@
-<section class="cta">
-  <div class="cta__inner">
-    <h2>Bring Natural Goodness Home</h2>
+<section class="cta" aria-labelledby="cta-title">
+  <div class="container cta__inner" appReveal>
+    <i class="fa-solid fa-leaf cta__leaf" aria-hidden="true"></i>
+    <h2 id="cta-title">Bring Natural Goodness Home</h2>
     <p>Have a question about our products? Contact us directly on WhatsApp.</p>
-    <button class="cta__btn" (click)="contact()">
+    <button type="button" class="btn btn--light" (click)="contact()">
       <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
       Talk to Us on WhatsApp
     </button>

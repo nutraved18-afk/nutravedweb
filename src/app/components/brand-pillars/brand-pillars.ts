@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Reveal } from '../../directives/motion';
 
 interface Pillar {
   icon: string;
@@ -9,9 +9,9 @@ interface Pillar {
 @Component({
   selector: 'app-brand-pillars',
   standalone: true,
-  imports: [CommonModule],
+  imports: [Reveal],
   templateUrl: './brand-pillars.html',
-  styleUrl: './brand-pillars.scss'
+  styleUrl: './brand-pillars.scss',
 })
 export class BrandPillars {
   pillars: Pillar[] = [
@@ -19,6 +19,6 @@ export class BrandPillars {
     { icon: 'fa-solid fa-heart-pulse', text: 'आरोग्यदायी आणि पौष्टिक' },
     { icon: 'fa-solid fa-mortar-pestle', text: 'पारंपरिक पद्धतीने' },
     { icon: 'fa-solid fa-people-roof', text: 'संपूर्ण कुटुंबासाठी' },
-    { icon: 'fa-solid fa-ban', text: 'कोणतेही कृत्रिम रंग नाही' }
+    { icon: 'fa-solid fa-ban', text: 'कोणतेही कृत्रिम रंग नाही' },
   ];
 }

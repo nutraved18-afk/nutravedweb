@@ -42,3 +42,9 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Accidental literal "~" folder created by a tool (home-dir path not expanded)
+/~/
+
+# Local Claude Code overrides
+.claude/settings.local.json

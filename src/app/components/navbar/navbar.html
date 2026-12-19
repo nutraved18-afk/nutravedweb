@@ -1,38 +1,28 @@
-<header class="navbar">
+<header class="navbar" [class.navbar--scrolled]="scrolled() || isMenuOpen()" [class.navbar--open]="isMenuOpen()">
   <div class="navbar__inner">
-
-    <!-- Brand -->
-    <a href="#home" class="navbar__brand" (click)="closeMenu()" aria-label="NutraVed Home">
-      <span class="navbar__logo">
-        <img src="assets/brand/brand-logo.png" alt="NutraVed Logo" />
-      </span>
-      <span class="navbar__brand-name">
-        {{ brandName }}
-      </span>
+    <a href="#home" class="navbar__brand" (click)="closeMenu()" [attr.aria-label]="brandName + ' — back to top'">
+      <img class="navbar__logo" src="assets/brand/brand-logo.png" alt="" width="44" height="44" />
+      <span class="navbar__brand-name">{{ brandName }}</span>
     </a>
 
-    <!-- Navigation -->
-    <nav class="navbar__links" [class.navbar__links--open]="isMenuOpen">
-      <a href="#home" (click)="closeMenu()">Home</a>
-
-      <a href="#about" (click)="closeMenu()">About Us</a>
-
-      <a href="#products" (click)="closeMenu()">Our Products</a>
-
-      <a href="#contact" (click)="closeMenu()">Contact</a>
-
-      <button class="navbar__whatsapp-link" (click)="orderOnWhatsapp()">
+    <nav id="site-nav" class="navbar__links" aria-label="Primary" [class.navbar__links--open]="isMenuOpen()">
+      @for (link of links; track link.href) {
+        <a [href]="link.href" class="navbar__link" (click)="closeMenu()">{{ link.label }}</a>
+      }
+      <button type="button" class="btn navbar__cta" (click)="orderOnWhatsapp()">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
         Order on WhatsApp
       </button>
     </nav>
 
-    <!-- Mobile Menu -->
-    <button class="navbar__toggle" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen"
-      aria-label="Toggle navigation menu">
-      <span></span>
-      <span></span>
-      <span></span>
+    <button
+      type="button"
+      class="navbar__toggle"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="isMenuOpen()"
+      aria-controls="site-nav"
+      [attr.aria-label]="isMenuOpen() ? 'Close menu' : 'Open menu'">
+      <span></span><span></span>
     </button>
-
   </div>
 </header>
